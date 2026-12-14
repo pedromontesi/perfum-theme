@@ -1,4 +1,37 @@
 // parts/footer.html
+.footer-wrapper {
+  display: flex;
+  gap: 40px;
+}
+
 .footer-container {
-  padding: 10px 20px;
+  color: #fff;
+  background-color: #2E2020;
+  margin: 5px 10px;
+  padding: 5px 10px 30px;
+  border-radius: 16px;
+
+  background-image: url("../../../assets/images/footer.svg");
+  background-repeat: no-repeat;
+  background-position: right center;
+  background-size: 220px;
+}
+
+.footer-social,
+.footer-support {
+  
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  
+  p {
+    margin: 0;
+  }
+
+  a {
+    text-decoration: none;
+    color: #fff;
+  }
+
+
 }

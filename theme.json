@@ -8,7 +8,7 @@
       "palette": [
         { "slug": "base", "color": "#ffffff", "name": "Base" },
         { "slug": "contrast", "color": "#111111", "name": "Contraste" },
-        { "slug": "accent", "color": "#e4572e", "name": "Destaque" }
+        { "slug": "accent", "color": "#2E2020", "name": "Destaque" }
       ]
     },
     "typography": {

@@ -1,0 +1,48 @@
+.site-brand {
+  align-items: center;
+  gap: 10px;
+}
+
+.site-brand__logo {
+  display: flex;
+  color: var(--wp--preset--color--contrast);
+  transition: color 0.2s ease;
+
+  svg {
+    height: 74px;
+    
+    @media (max-width:428px) {
+    height: 54px;
+    }
+
+
+    width: auto;
+    transition: transform 0.2s ease;
+  }
+
+  &:hover {
+    color: var(--wp--preset--color--accent);
+
+  }
+}
+
+.site-brand__name {
+  font-family: var(--wp--preset--font-family--montserrat);
+  font-size: 2rem;
+
+ @media (max-width:428px) {
+    font-size: 1rem;
+ }
+
+  letter-spacing: -0.02em;
+  color: var(--wp--preset--color--contrast);
+  text-decoration: none;
+
+  .is-strong {
+    font-weight: 800;
+  }
+
+  .is-light {
+    font-weight: 400;
+  }
+}

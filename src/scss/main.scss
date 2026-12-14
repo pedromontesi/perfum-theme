@@ -1,7 +1,10 @@
 // Ponto de entrada. Compila para assets/css/main.css (npm run build).
 // Ordem: base primeiro, componentes depois.
 @use 'base/base';
+@use 'base/colors';
 
+
+@use 'components/site-brand';
 @use 'components/header';
 @use 'components/footer';
 @use 'components/button';

@@ -10,7 +10,7 @@
 
 .is-layout-constrained > .alignwide {
     max-width: initial;
-    padding: 0 20px;
+    padding: 20px;
 }
 
 .wp-block-site-title {
@@ -64,6 +64,9 @@
   float: initial;
   width: initial;
   display: flex;
+  flex-direction: column;
+  max-width: 300px;
+  padding: 0px 20px;
 }
 
 
@@ -92,10 +95,10 @@
 }
 
 
-.wc-block-product-template__responsive {
-    padding: 20px;
+// .wc-block-product-template__responsive {
+//     padding: 20px;
 
-}
+// }
 
 :root .has-text-align-center {
     text-align: left;
@@ -157,4 +160,40 @@
     .wc-block-product {
         width: 200px
     } 
+}
+
+.woocommerce-breadcrumb a, .taxonomy-product_cat.wp-block-post-terms a, .wc-block-grid__product-title {
+    text-decoration-color: transparent
+}
+
+.woocommerce-placeholder.wp-post-image {
+    border-radius: 16px;
+}
+
+
+.woocommerce div.product .woocommerce-tabs .panel {
+    box-shadow: rgba(0, 0, 0, 0.16) 0px 1px 4px;
+    padding: 16px;
+    border-radius: 16px;
+}
+
+.wp-block-navigation__responsive-container-close.wp-block-navigation__responsive-container-close.wp-block-navigation__responsive-container-close{
+    @media (max-width: 600px) {
+        padding: 10px 20px;
+        
+    }
+}
+
+.wp-block-woocommerce-empty-mini-cart-contents-block .wc-block-mini-cart__empty-cart-wrapper {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.wp-block-navigation__container:only-child, .wp-block-page-list:only-child  {
+     @media (max-width: 600px) {
+        padding: 0 10px;
+        
+    }
 }

@@ -1,0 +1,23 @@
+:root {
+    --wp--preset--color--contrast: #2E2020;
+}
+
+.woocommerce span.onsale,
+:root :where(.wp-element-button, .wp-block-button__link) {
+    background-color: #2E2020
+}
+
+:root :where(.wp-element-button, .wp-block-button__link),
+.woocommerce div.product form.cart button.single_add_to_cart_button, .woocommerce div.product form.cart button[name="add-to-cart"] {
+    border-radius: 32px;
+}
+.woocommerce-breadcrumb a,
+.taxonomy-product_cat.wp-block-post-terms a,
+.wc-block-grid__product-title {
+    text-decoration: none;
+    color: #000
+}
+
+.wc-block-components-notice-banner.is-info svg {
+    display: none;
+}
