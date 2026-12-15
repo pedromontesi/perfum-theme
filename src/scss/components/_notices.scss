@@ -1,0 +1,17 @@
+@use '../abstracts' as *;
+
+// WooCommerce notice banners
+.wc-block-components-notice-banner {
+  &.is-success {
+    border-color: $color-brand;
+    background-color: transparent;
+
+    > svg {
+      background-color: $color-brand;
+    }
+  }
+
+  &.is-info svg {
+    display: none;
+  }
+}

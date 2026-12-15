@@ -1,42 +1,40 @@
+@use '../abstracts' as *;
+
+// patterns/site-brand.php (logo + site name)
 .site-brand {
   align-items: center;
-  gap: 10px;
+  gap: $space-sm;
 }
 
 .site-brand__logo {
   display: flex;
-  color: var(--wp--preset--color--contrast);
-  transition: color 0.2s ease;
+  color: $color-brand;
+  @include transition(color);
 
   svg {
-    height: 74px;
-    
-    @media (max-width:428px) {
-    height: 54px;
-    }
-
-
     width: auto;
-    transition: transform 0.2s ease;
+    height: $logo-height;
+    @include transition(transform);
+
+    @include down(xs) {
+      height: $logo-height-mobile;
+    }
   }
 
   &:hover {
-    color: var(--wp--preset--color--accent);
-
+    color: $color-accent;
   }
 }
 
 .site-brand__name {
-  font-family: var(--wp--preset--font-family--montserrat);
+  font-family: $font-brand;
   font-size: 2rem;
-
- @media (max-width:428px) {
-    font-size: 1rem;
- }
-
   letter-spacing: -0.02em;
-  color: var(--wp--preset--color--contrast);
-  text-decoration: none;
+  @include link-plain($color-brand);
+
+  @include down(xs) {
+    font-size: 1.4rem;
+  }
 
   .is-strong {
     font-weight: 800;

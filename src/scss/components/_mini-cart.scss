@@ -1,0 +1,5 @@
+@use '../abstracts' as *;
+
+.wp-block-woocommerce-empty-mini-cart-contents-block .wc-block-mini-cart__empty-cart-wrapper {
+  @include flex(column, center, center);
+}

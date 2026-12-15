@@ -1,12 +1,24 @@
-<!-- wp:group {"tagName":"header","className":"header-container","layout":{"type":"flex","justifyContent":"space-between"}} -->
-<span class="topbar-info">
-  <a target="_blank" href="https://rastreamento.correios.com.br/app/index.php">Rastrear Encomenda | </a>
-  <a href="">Suporte</a>
-</span>
+<!-- wp:group {"className":"topbar","layout":{"type":"flex","justifyContent":"right"}} -->
+<div class="wp-block-group topbar">
+  <!-- wp:html -->
+  <nav class="topbar__nav" aria-label="Atalhos">
+    <a class="topbar__link" href="https://rastreamento.correios.com.br/app/index.php" target="_blank" rel="noopener noreferrer">Rastrear encomenda</a>
+    <a class="topbar__link" href="#">Suporte</a>
+  </nav>
+  <!-- /wp:html -->
+</div>
+<!-- /wp:group -->
 
+<!-- wp:group {"tagName":"header","className":"header-container","layout":{"type":"flex","justifyContent":"space-between"}} -->
 <header class="wp-block-group header-container">
   <!-- wp:pattern {"slug":"arcadestoretheme/site-brand"} /-->
-  <!-- wp:navigation /-->
-  <!-- wp:woocommerce/mini-cart {"productCountVisibility":"greater_than_zero"} /-->
+
+  <!-- wp:group {"className":"header-actions","layout":{"type":"flex","flexWrap":"nowrap"}} -->
+  <div class="wp-block-group header-actions">
+    <!-- wp:pattern {"slug":"arcadestoretheme/header-search"} /-->
+    <!-- wp:navigation /-->
+    <!-- wp:woocommerce/mini-cart {"productCountVisibility":"greater_than_zero"} /-->
+  </div>
+  <!-- /wp:group -->
 </header>
 <!-- /wp:group -->

@@ -1,16 +1,84 @@
+@use 'sass:list';
 @use 'sass:map';
+@use 'variables' as *;
 
-// Breakpoints (782px é o ponto "mobile" do próprio WordPress)
-$breakpoints: (
-  sm: 600px,
-  md: 782px,
-  lg: 1024px,
-  xl: 1280px,
-);
+// Media queries ---------------------------------------------------------
+// up(md)   -> from 782px and wider
+// down(sm) -> up to 600px (inclusive)
 
-// Uso: @include up(md) { ... }
 @mixin up($key) {
   @media (min-width: map.get($breakpoints, $key)) {
     @content;
   }
+}
+
+@mixin down($key) {
+  @media (max-width: map.get($breakpoints, $key)) {
+    @content;
+  }
+}
+
+// Layout ----------------------------------------------------------------
+// Only the arguments you pass are emitted, so it never overrides the
+// values WordPress layout classes already set.
+
+@mixin flex($direction: null, $justify: null, $align: null, $gap: null) {
+  display: flex;
+
+  @if $direction {
+    flex-direction: $direction;
+  }
+
+  @if $justify {
+    justify-content: $justify;
+  }
+
+  @if $align {
+    align-items: $align;
+  }
+
+  @if $gap {
+    gap: $gap;
+  }
+}
+
+// Accessibility ---------------------------------------------------------
+
+@mixin visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+// Links -----------------------------------------------------------------
+
+@mixin link-plain($color: inherit, $hover-color: null) {
+  color: $color;
+  text-decoration: none;
+
+  @if $hover-color {
+    &:hover,
+    &:focus-visible {
+      color: $hover-color;
+    }
+  }
+}
+
+// Motion ----------------------------------------------------------------
+// Usage: @include transition(width opacity);
+
+@mixin transition($properties, $duration: $duration-base, $easing: $easing-base) {
+  $list: ();
+
+  @each $property in $properties {
+    $list: list.append($list, $property $duration $easing, comma);
+  }
+
+  transition: $list;
 }

@@ -1,0 +1,52 @@
+// Design tokens.
+//
+// Brand colors live in theme.json (single source of truth) and are exposed
+// here as CSS custom properties, so the editor and the front end always
+// agree. Only values that are not part of the theme.json palette are plain
+// Sass values.
+
+// Colors
+$color-brand: var(--wp--preset--color--contrast);
+$color-accent: var(--wp--preset--color--accent);
+$color-ink: #000;
+$color-muted: #4c4c4c;
+$color-on-dark: #F6E6E6;
+
+// Typography
+$font-brand: var(--wp--preset--font-family--montserrat);
+
+// Spacing scale
+$space-xxs: 5px;
+$space-xs: 8px;
+$space-sm: 10px;
+$space-md: 16px;
+$space-lg: 20px;
+$space-xl: 40px;
+$space-xxl: 60px;
+
+// Horizontal padding used by every page section
+$gutter: $space-lg;
+
+// Radius
+$radius-md: 16px;
+$radius-pill: 32px;
+$radius-full: 9999px;
+
+// Motion
+$duration-base: 0.2s;
+$easing-base: ease-in-out;
+
+// Header
+$logo-height: 74px;
+$logo-height-mobile: 54px;
+$search-width: 150px;
+$search-width-focus: 250px;
+
+// Breakpoints (782px is WordPress' own "mobile" breakpoint)
+$breakpoints: (
+  xs: 428px,
+  sm: 600px,
+  md: 782px,
+  lg: 1024px,
+  xl: 1280px,
+);

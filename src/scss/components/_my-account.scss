@@ -1,3 +1,33 @@
+@use '../abstracts' as *;
+
+// WooCommerce "My account" page
 .woocommerce-MyAccount-navigation {
-    padding: 10px 20px;
+  padding: $space-sm $gutter;
+
+  a {
+    color: $color-ink;
+  }
+}
+
+.woocommerce-account {
+  .wp-block-post-title {
+    max-width: initial;
+    padding: $space-xxl $gutter $space-sm;
+  }
+
+  .woocommerce-MyAccount-content {
+    @include flex(column);
+    float: initial;
+    width: initial;
+    max-width: 300px;
+    padding: 0 $gutter;
+  }
+
+  .woocommerce-MyAccount-navigation li {
+    &.is-active a,
+    a:hover {
+      color: $color-muted;
+      text-decoration: none;
+    }
+  }
 }

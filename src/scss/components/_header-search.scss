@@ -1,0 +1,72 @@
+@use '../abstracts' as *;
+
+// patterns/header-search.php
+$icon-gutter: 40px; // room for the magnifier inside the input
+
+.header-search {
+  @include flex(row, flex-end, center);
+  // Reserves the focused width, so the siblings never shift on focus.
+  width: $search-width-focus;
+
+  // Mobile: the search wraps to its own full-width row.
+  @include down(sm) {
+    order: 1;
+    flex-basis: 100%;
+    width: 100%;
+  }
+}
+
+.header-search__label {
+  @include visually-hidden;
+}
+
+.header-search__field {
+  position: relative;
+  display: flex;
+
+  @include down(sm) {
+    width: 100%;
+  }
+}
+
+.header-search__input {
+  width: $search-width;
+  padding: $space-sm 0 $space-sm $icon-gutter;
+  border: 1px solid $color-brand;
+  border-radius: $radius-full;
+  outline: none;
+  appearance: none;
+  opacity: 0.8;
+  @include transition(width opacity box-shadow);
+
+  &:focus {
+    width: $search-width-focus;
+    opacity: 1;
+  }
+
+  @include down(sm) {
+    width: 100%;
+
+    &:focus {
+      width: 100%;
+    }
+  }
+}
+
+.header-search__button {
+  position: absolute;
+  top: 50%;
+  left: $space-sm;
+  display: flex;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: $color-brand;
+  cursor: pointer;
+  transform: translateY(-50%);
+
+  svg {
+    width: 20px;
+    height: 20px;
+  }
+}

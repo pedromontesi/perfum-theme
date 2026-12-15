@@ -1,0 +1,45 @@
+@use '../abstracts' as *;
+
+// Global layout rules.
+// Brand colors and fonts live in theme.json; Sass-only tokens live in
+// abstracts/_variables.scss.
+
+// Neutralize the constrained layout so full-width sections work.
+.is-layout-constrained > :where(:not(.alignleft):not(.alignright):not(.alignfull)) {
+  max-width: initial;
+  margin-left: initial;
+  margin-right: initial;
+}
+
+.is-layout-constrained > .alignwide {
+  max-width: initial;
+  padding: $gutter;
+}
+
+// No vertical gaps between top-level blocks.
+:root :where(.is-layout-constrained) > *,
+:where(.wp-site-blocks) > * {
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
+:root .has-text-align-center {
+  text-align: left;
+}
+
+.wp-block-site-title {
+  padding: 0;
+}
+
+.wp-block-post-title,
+.wp-block-heading {
+  padding: 0 $gutter;
+}
+
+.wp-block-paragraph {
+  margin-top: $space-xl;
+}
+
+.woocommerce-MyAccount-navigation a {
+  color: $color-brand
+}

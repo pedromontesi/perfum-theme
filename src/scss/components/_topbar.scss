@@ -1,0 +1,20 @@
+@use '../abstracts' as *;
+
+// parts/header.html (strip above the header)
+.topbar {
+  padding: $space-sm $gutter;
+  background-color: $color-brand;
+}
+
+.topbar__nav {
+  @include flex($align: center, $gap: $space-sm);
+}
+
+.topbar__link {
+  @include link-plain($color-on-dark);
+
+  & + & {
+    padding-left: $space-sm;
+    border-left: 1px solid rgba($color-on-dark, 0.4);
+  }
+}

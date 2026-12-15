@@ -1,0 +1,20 @@
+@use '../abstracts' as *;
+
+// Horizontal shelf of products used on the home page.
+.hero-shelf {
+  @include flex($justify: start);
+  grid-template-columns: initial;
+  max-width: 1920px;
+  padding: $space-sm $gutter;
+
+  .wp-block-button,
+  .wp-block-post-title,
+  .wc-block-components-product-price,
+  .wc-block-components-product-sale-badge--align-right {
+    display: none;
+  }
+
+  .wc-block-product {
+    width: 200px;
+  }
+}

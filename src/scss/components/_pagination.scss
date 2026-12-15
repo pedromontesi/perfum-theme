@@ -1,0 +1,18 @@
+@use '../abstracts' as *;
+
+.wp-block-query-pagination {
+  justify-content: start;
+}
+
+.page-numbers {
+  @include link-plain($color-ink);
+
+  &.current {
+    color: $color-muted;
+  }
+}
+
+.wp-block-query-pagination-previous,
+.wp-block-query-pagination-next {
+  @include link-plain($color-ink, $color-muted);
+}

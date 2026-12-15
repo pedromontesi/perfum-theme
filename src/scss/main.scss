@@ -1,11 +1,24 @@
-// Ponto de entrada. Compila para assets/css/main.css (npm run build).
-// Ordem: base primeiro, componentes depois.
-@use 'base/base';
-@use 'base/colors';
+// Entry point. Compiles to assets/css/main.css (npm run dev / npm run build).
+// Order: global layout first, then one partial per component.
 
+@use 'base/layout';
 
+// Header
+@use 'components/topbar';
 @use 'components/site-brand';
 @use 'components/header';
+@use 'components/header-search';
+@use 'components/navigation';
+@use 'components/mini-cart';
+
+// Footer
 @use 'components/footer';
+
+// Content
 @use 'components/button';
+@use 'components/hero-shelf';
+@use 'components/pagination';
 @use 'components/product-card';
+@use 'components/product-page';
+@use 'components/notices';
+@use 'components/my-account';

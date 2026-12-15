@@ -1,37 +1,37 @@
-// parts/footer.html
-.footer-wrapper {
-  display: flex;
-  gap: 40px;
-}
+@use '../abstracts' as *;
 
-.footer-container {
-  color: #fff;
-  background-color: #2E2020;
-  margin: 5px 10px;
-  padding: 5px 10px 30px;
-  border-radius: 16px;
-
-  background-image: url("../../../assets/images/footer.svg");
+// patterns/site-footer.php
+.site-footer {
+  margin: $space-xxs $space-sm;
+  padding: $space-xxs $space-sm 30px;
+  border-radius: $radius-md;
+  background-color: $color-brand;
+  background-image: url('../images/footer.svg');
   background-repeat: no-repeat;
   background-position: right center;
   background-size: 220px;
+  color: $color-on-dark;
 }
 
-.footer-social,
-.footer-support {
-  
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
-  
-  p {
-    margin: 0;
-  }
+.site-footer__columns {
+  @include flex($gap: $space-xl);
+}
+
+.site-footer__column {
+  @include flex(column, $gap: $space-xs);
+}
+
+.site-footer__title {
+  margin: 0;
+}
+
+.site-footer__list {
+  @include flex(column, $gap: $space-xs);
+  margin: 0;
+  padding: 0;
+  list-style: none;
 
   a {
-    text-decoration: none;
-    color: #fff;
+    @include link-plain($color-on-dark);
   }
-
-
 }

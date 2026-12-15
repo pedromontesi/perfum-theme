@@ -1,0 +1,19 @@
+@use '../abstracts' as *;
+
+// Mobile tweaks for the core Navigation block.
+
+// Repeating the class raises the specificity over the core styles.
+$close-button: '.wp-block-navigation__responsive-container-close';
+
+#{$close-button}#{$close-button}#{$close-button} {
+  @include down(sm) {
+    padding: $space-sm $gutter;
+  }
+}
+
+.wp-block-navigation__container:only-child,
+.wp-block-page-list:only-child {
+  @include down(sm) {
+    padding: 0 $space-sm;
+  }
+}

@@ -1,5 +1,5 @@
 <?php
-// CSS compilado de src/scss (npm run build).
+// Compiled CSS from src/scss (npm run build).
 add_action('wp_enqueue_scripts', function () {
   $rel  = 'assets/css/main.css';
   $path = get_theme_file_path($rel);
@@ -12,11 +12,11 @@ add_action('wp_enqueue_scripts', function () {
     'arcade-main',
     get_theme_file_uri($rel),
     [],
-    filemtime($path) // muda a versão quando o arquivo muda, sem cache velho
+    filemtime($path) // bumps the version whenever the file changes, so no stale cache
   );
 });
 
-// Mesmo CSS dentro do editor de blocos.
+// Same CSS inside the block editor.
 add_action('after_setup_theme', function () {
   add_editor_style('assets/css/main.css');
 });

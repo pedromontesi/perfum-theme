@@ -1,9 +1,19 @@
-// Botões (core/button e WooCommerce)
-.wc-block-components-product-button__button {
-  border-radius: 32px;
-  align-items: initial;
+@use '../abstracts' as *;
+
+// Buttons (core/button and WooCommerce)
+:root :where(.wp-element-button, .wp-block-button__link),
+.woocommerce span.onsale {
+  background-color: $color-brand;
 }
 
+:root :where(.wp-element-button, .wp-block-button__link),
+.woocommerce div.product form.cart button.single_add_to_cart_button,
+.woocommerce div.product form.cart button[name='add-to-cart'],
+.wc-block-components-product-button__button {
+  border-radius: $radius-pill;
+}
+
+.wc-block-components-product-button__button,
 .wp-block-button.wc-block-components-product-button {
-    align-items: initial;
+  align-items: initial;
 }
