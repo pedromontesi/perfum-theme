@@ -1,0 +1,7 @@
+@use '../abstracts' as *;
+
+// Plain dark links shared by the listing and the product page
+.woocommerce-breadcrumb a,
+.taxonomy-product_cat.wp-block-post-terms a {
+  @include link-plain($color-ink);
+}

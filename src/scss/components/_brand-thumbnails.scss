@@ -1,0 +1,27 @@
+@use '../abstracts' as *;
+
+// WooCommerce [product_brand_thumbnails] shortcode (grid of brand logos).
+$brand-logo-size: 120px;
+
+ul.brand-thumbnails {
+  @include flex($justify: start);
+  margin-top: 0;
+  padding: $gutter;
+
+  li {
+    width: $brand-logo-size;
+    margin: 0;
+  }
+
+  // Same square box for every logo, whatever the proportion of the file.
+  img.brand-thumbnail {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: contain;
+    @include transition(transform);
+
+    @include on-hover {
+      transform: scale($hover-zoom);
+    }
+  }
+}

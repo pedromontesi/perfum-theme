@@ -56,20 +56,6 @@
   border: 0;
 }
 
-// Links -----------------------------------------------------------------
-
-@mixin link-plain($color: inherit, $hover-color: null) {
-  color: $color;
-  text-decoration: none;
-
-  @if $hover-color {
-    &:hover,
-    &:focus-visible {
-      color: $hover-color;
-    }
-  }
-}
-
 // Motion ----------------------------------------------------------------
 // Usage: @include transition(width opacity);
 
@@ -81,4 +67,44 @@
   }
 
   transition: $list;
+}
+
+// Hover effects that MOVE things. Only on devices that really hover (not on
+// touch screens) and only for people who did not ask for reduced motion.
+// Color changes do not need this: use link-plain() or a plain :hover.
+@mixin on-hover {
+  @media (hover: hover) and (prefers-reduced-motion: no-preference) {
+    &:hover {
+      @content;
+    }
+  }
+}
+
+// Fades and lifts an element in as it enters the viewport (CSS only).
+// Needs the "reveal-up" keyframes from base/_motion.scss. Where scroll-driven
+// animations or motion are not available the element simply stays visible,
+// so nothing is ever hidden by this mixin.
+@mixin reveal-on-scroll {
+  @media (prefers-reduced-motion: no-preference) {
+    @supports (animation-timeline: view()) {
+      animation: reveal-up 1ms linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 60%;
+    }
+  }
+}
+
+// Links -----------------------------------------------------------------
+
+@mixin link-plain($color: inherit, $hover-color: null) {
+  color: $color;
+  text-decoration: none;
+  @include transition(color);
+
+  @if $hover-color {
+    &:hover,
+    &:focus-visible {
+      color: $hover-color;
+    }
+  }
 }

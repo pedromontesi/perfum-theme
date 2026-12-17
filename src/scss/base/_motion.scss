@@ -1,0 +1,26 @@
+@use '../abstracts' as *;
+
+// Everything that fades in while you scroll lives in this one list.
+// Hover effects stay next to the component they belong to.
+
+@keyframes reveal-up {
+  from {
+    opacity: 0;
+    transform: translateY($reveal-distance);
+  }
+
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+// Skipped inside the block editor, so blocks never hide while you edit.
+body:not(.editor-styles-wrapper) {
+  // Product cards (the horizontal hero shelf scrolls on its own, so it is out)
+  .wc-block-product:not(.hero-shelf *),
+  .brand-thumbnails li,
+  .wp-block-heading {
+    @include reveal-on-scroll;
+  }
+}

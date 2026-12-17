@@ -1,0 +1,18 @@
+@use '../abstracts' as *;
+
+// parts/header.html
+.header-container {
+  padding: $space-sm $gutter;
+}
+
+// Groups the search, the navigation and the mini-cart (kept on one row).
+.header-actions {
+  align-items: center;
+  gap: $space-lg;
+
+  // Mobile: the group takes its own row below the brand.
+  @include down(sm) {
+    flex: 1 1 100%;
+    gap: $space-sm;
+  }
+}

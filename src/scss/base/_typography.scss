@@ -1,0 +1,17 @@
+@use '../abstracts' as *;
+
+.wp-block-site-title {
+  padding: 0;
+}
+
+.wp-block-heading {
+  padding: 0 $gutter;
+}
+
+.wp-block-paragraph {
+  margin-top: $space-xl;
+}
+
+.wp-block-post-title a {
+  color: $color-ink;
+}

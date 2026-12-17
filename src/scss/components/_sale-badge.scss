@@ -1,0 +1,22 @@
+@use '../abstracts' as *;
+
+// Sale badge (product cards and product page)
+$badge-offset: 12px;
+
+// Classic WooCommerce badge
+.woocommerce span.onsale {
+  background-color: $color-brand;
+}
+
+// Block badge
+.wc-block-components-product-sale-badge {
+  top: $badge-offset;
+  right: $badge-offset;
+}
+
+.wc-block-components-product-sale-badge--align-right {
+  border: none;
+  border-radius: $radius-md;
+  background-color: $color-ink;
+  color: $color-on-dark;
+}

@@ -1,0 +1,29 @@
+@use '../abstracts' as *;
+
+// Product listing (shop page, categories, shelves) and product cards.
+.wc-block-grid__product-title,
+.added_to_cart.wc_forward {
+  @include link-plain($color-ink);
+}
+
+.wc-block-components-product-image.wp-block-woocommerce-product-image,
+.woocommerce-placeholder.wp-post-image {
+  border-radius: $radius-md;
+}
+
+// Card motion: the image zooms inside its rounded frame.
+.wc-block-components-product-image.wp-block-woocommerce-product-image {
+  overflow: hidden;
+
+  img {
+    @include transition(transform, $duration-slow);
+  }
+}
+
+.wc-block-product {
+  @include on-hover {
+    .wc-block-components-product-image img {
+      transform: scale($hover-zoom);
+    }
+  }
+}

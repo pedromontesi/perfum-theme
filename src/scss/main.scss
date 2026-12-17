@@ -1,24 +1,36 @@
 // Entry point. Compiles to assets/css/main.css (npm run dev / npm run build).
-// Order: global layout first, then one partial per component.
+//
+// base/        global rules (layout, typography, focus)
+// layout/      site shell: header pieces and footer
+// components/  small UI pieces shared by several pages
+// pages/       rules that belong to one kind of page (home, PLP, PDP, account)
 
-@use 'base/layout';
+@use 'base/global';
+@use 'base/typography';
+@use 'base/utilities';
+@use 'base/focus';
+@use 'base/motion';
 
-// Header
-@use 'components/topbar';
-@use 'components/site-brand';
-@use 'components/header';
-@use 'components/header-search';
-@use 'components/navigation';
-@use 'components/mini-cart';
+// Shell
+@use 'layout/topbar';
+@use 'layout/site-brand';
+@use 'layout/header';
+@use 'layout/header-search';
+@use 'layout/navigation';
+@use 'layout/mini-cart';
+@use 'layout/footer';
 
-// Footer
-@use 'components/footer';
-
-// Content
+// Shared components
 @use 'components/button';
-@use 'components/hero-shelf';
+@use 'components/sale-badge';
+@use 'components/product-links';
 @use 'components/pagination';
-@use 'components/product-card';
-@use 'components/product-page';
 @use 'components/notices';
-@use 'components/my-account';
+@use 'components/brand-thumbnails';
+
+// Pages
+@use 'pages/home';
+@use 'pages/plp';
+@use 'pages/pdp';
+@use 'pages/account';
+@use 'pages/splash';

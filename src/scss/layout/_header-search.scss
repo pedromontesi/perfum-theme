@@ -8,11 +8,11 @@ $icon-gutter: 40px; // room for the magnifier inside the input
   // Reserves the focused width, so the siblings never shift on focus.
   width: $search-width-focus;
 
-  // Mobile: the search wraps to its own full-width row.
+  // Mobile: the search takes all the room the nav and the cart leave free.
   @include down(sm) {
-    order: 1;
-    flex-basis: 100%;
-    width: 100%;
+    flex: 1 1 auto;
+    min-width: 0;
+    width: auto;
   }
 }
 
@@ -42,6 +42,13 @@ $icon-gutter: 40px; // room for the magnifier inside the input
   &:focus {
     width: $search-width-focus;
     opacity: 1;
+  }
+
+  // Hides the browser's own clear (x) button.
+  &::-webkit-search-cancel-button,
+  &::-webkit-search-decoration {
+    appearance: none;
+    display: none;
   }
 
   @include down(sm) {

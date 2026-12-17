@@ -34,12 +34,16 @@ $radius-full: 9999px;
 
 // Motion
 $duration-base: 0.2s;
+$duration-slow: 0.4s;
 $easing-base: ease-in-out;
+$reveal-distance: 24px; // how far an element travels while it fades in
+$hover-lift: -2px; // buttons rise this much on hover
+$hover-zoom: 1.05; // product images zoom this much on hover
 
 // Header
 $logo-height: 74px;
 $logo-height-mobile: 54px;
-$search-width: 150px;
+$search-width: initial;
 $search-width-focus: 250px;
 
 // Breakpoints (782px is WordPress' own "mobile" breakpoint)

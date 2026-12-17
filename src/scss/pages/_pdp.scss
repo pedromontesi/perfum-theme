@@ -1,0 +1,29 @@
+@use '../abstracts' as *;
+
+// Single product page (WooCommerce)
+.woocommerce div.product {
+  // Gallery
+  div.images {
+    .woocommerce-product-gallery__image--placeholder,
+    img {
+      border-radius: $radius-md;
+    }
+
+    .flex-control-thumbs {
+      @include flex($gap: $space-lg);
+      padding-top: $space-lg;
+    }
+  }
+
+  // Tabs
+  .woocommerce-tabs .panel {
+    padding: $space-md;
+    border-radius: $radius-md;
+    background-color: $color-brand;
+    color: $color-on-dark;
+  }
+}
+
+#tab-title-reviews {
+  display: none;
+}

@@ -18,3 +18,14 @@
     width: 200px;
   }
 }
+
+// Any product shelf: add the "product-shelf" class to the Product Collection
+// block (Advanced > Additional CSS class(es)). The shop page does not have it.
+.product-shelf .wc-block-product-template {
+  padding-inline: $gutter;
+}
+
+// Heading of the "Novidades" shelf only.
+[data-collection='woocommerce/product-collection/new-arrivals'] > .wp-block-heading {
+  padding: 0 $gutter;
+}

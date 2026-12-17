@@ -1,9 +1,13 @@
 @use '../abstracts' as *;
 
 // Buttons (core/button and WooCommerce)
-:root :where(.wp-element-button, .wp-block-button__link),
-.woocommerce span.onsale {
+:root :where(.wp-element-button, .wp-block-button__link) {
   background-color: $color-brand;
+  @include transition(transform opacity);
+
+  @include on-hover {
+    transform: translateY($hover-lift);
+  }
 }
 
 :root :where(.wp-element-button, .wp-block-button__link),

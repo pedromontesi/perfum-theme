@@ -1,0 +1,7 @@
+// Removes the browser focus ring everywhere.
+// Heads up: keyboard users lose the focus indicator. If you want to keep it,
+// replace this with a ring that matches the brand, e.g.
+// :focus-visible { outline: 2px solid var(--wp--preset--color--contrast); }
+*:focus-visible {
+  outline: none !important;
+}

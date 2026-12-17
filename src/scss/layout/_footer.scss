@@ -1,0 +1,63 @@
+@use '../abstracts' as *;
+
+// patterns/site-footer.php
+$arrow-size: 0.65em;
+
+.site-footer {
+  margin: $space-xxl $space-xxs $space-xxs;
+  padding: 30px $space-sm;
+  border-radius: $radius-md;
+  background-color: $color-brand;
+  background-image: url('../images/footer.svg');
+  background-repeat: no-repeat;
+  background-position: right center;
+  background-size: 220px;
+  color: $color-on-dark;
+}
+
+.site-footer__columns {
+  @include flex($gap: $space-xl);
+}
+
+.site-footer__column {
+  @include flex(column, $gap: $space-xs);
+}
+
+.site-footer__title {
+  margin: 0;
+}
+
+.site-footer__list {
+  @include flex(column, $gap: $space-xs);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+
+  a {
+    @include link-plain($color-on-dark);
+
+    // Arrow after the link text. It is a mask, so it takes the link color
+    // instead of the color baked into the svg file.
+    &::after {
+      content: '';
+      display: inline-block;
+      width: $arrow-size;
+      height: $arrow-size;
+      margin-left: $space-xs;
+      background-color: currentColor;
+      mask: url('../images/arrow_outward.svg') no-repeat center / contain;
+      @include transition(transform);
+    }
+
+    @include on-hover {
+      &::after {
+        transform: translate(2px, -2px);
+      }
+    }
+
+    &:hover,
+    &:focus-visible {
+      text-decoration: underline;
+    }
+  }
+}

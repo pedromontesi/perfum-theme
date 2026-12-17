@@ -1,0 +1,21 @@
+@use '../abstracts' as *;
+
+// templates/splash.html (full-screen page without header and footer)
+.splash {
+  @include flex(column, center, center, $space-lg);
+  min-height: 100vh;
+  padding: $gutter;
+  background-color: $color-brand;
+  color: $color-on-dark;
+  text-align: center;
+
+  a {
+    color: inherit;
+  }
+
+  // The brand is dark by default, so it flips to light on this background.
+  .site-brand__logo,
+  .site-brand__name {
+    color: $color-on-dark;
+  }
+}
