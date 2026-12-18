@@ -29,3 +29,12 @@
 [data-collection='woocommerce/product-collection/new-arrivals'] > .wp-block-heading {
   padding: 0 $gutter;
 }
+
+.wp-block-gallery {
+  padding: 10px 20px;
+}
+
+.wp-block-gallery figure img {
+  border-radius: 16px;
+  box-shadow: rgba(0, 0, 0, 0.16) 0px 1px 4px;
+}

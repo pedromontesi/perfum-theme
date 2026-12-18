@@ -12,7 +12,7 @@
     <div class="site-footer__column">
       <h2 class="site-footer__title">Redes sociais</h2>
       <ul class="site-footer__list">
-        <li><a href="#">X</a></li>
+        <li><a href="https://x.com/tailandesasrio" target="_blank" >X</a></li>
         <li><a href="#">Instagram</a></li>
       </ul>
     </div>
@@ -21,7 +21,7 @@
       <h2 class="site-footer__title">Suporte</h2>
       <ul class="site-footer__list">
         <li><a href="#">WhatsApp</a></li>
-        <li><a href="#">E-mail</a></li>
+        <li><a href="mailto:suporte@tailandesasdorio.com.br">E-mail</a></li>
       </ul>
     </div>
   </div>

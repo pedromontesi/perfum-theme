@@ -26,3 +26,19 @@
 :root .has-text-align-center {
   text-align: left;
 }
+
+// a:visited,
+// a {
+//   color: $color-brand;
+// }
+
+  // "Entrar" / "Cadastre-se" headings: they have no class, so they are
+  // reached through their column wrappers.
+  .u-column1 > h2,
+  .u-column2 > h2 {
+    padding-inline: $gutter;
+  }
+
+  .wc-block-components-address-form__country.wc-block-components-country-input {
+    margin-top: 20px !important;
+  }

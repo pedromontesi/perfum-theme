@@ -26,6 +26,9 @@ Thumbs.db
 *.swp
 *~
 
+# Build de produção (npm run build)
+dist/
+
 # Pacotes gerados para instalar o tema
 *.zip
 *.tar.gz

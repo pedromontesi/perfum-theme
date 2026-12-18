@@ -19,6 +19,15 @@
   text-align: left;
 }
 
+.u-column1 > h2,
+.u-column2 > h2 {
+  padding-inline: 20px;
+}
+
+.wc-block-components-address-form__country.wc-block-components-country-input {
+  margin-top: 20px !important;
+}
+
 .wp-block-site-title {
   padding: 0;
 }
@@ -441,6 +450,15 @@ ul.brand-thumbnails img.brand-thumbnail {
   padding: 0 20px;
 }
 
+.wp-block-gallery {
+  padding: 10px 20px;
+}
+
+.wp-block-gallery figure img {
+  border-radius: 16px;
+  box-shadow: rgba(0, 0, 0, 0.16) 0px 1px 4px;
+}
+
 .wc-block-grid__product-title,
 .added_to_cart.wc_forward {
   color: #000;
@@ -464,6 +482,10 @@ ul.brand-thumbnails img.brand-thumbnail {
   .wc-block-product:hover .wc-block-components-product-image img {
     transform: scale(1.05);
   }
+}
+
+.wc-block-components-product-image {
+  box-shadow: rgba(0, 0, 0, 0.16) 0px 1px 4px;
 }
 
 .woocommerce div.product div.images .woocommerce-product-gallery__image--placeholder,
@@ -509,6 +531,12 @@ ul.brand-thumbnails img.brand-thumbnail {
 .woocommerce-account .woocommerce-MyAccount-navigation li a:hover {
   color: #4c4c4c;
   text-decoration: none;
+}
+
+form.woocommerce-ResetPassword.lost_reset_password,
+form.woocommerce-form.woocommerce-form-register.register,
+form.woocommerce-form.woocommerce-form-login.login {
+  margin: 10px 20px;
 }
 
 .splash {
